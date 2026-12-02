@@ -38,6 +38,15 @@ create table if not exists public.teachers (
   created_at timestamptz not null default now()
 );
 
+alter table public.profiles
+  add column if not exists email text;
+
+alter table public.students
+  add column if not exists email text;
+
+alter table public.teachers
+  add column if not exists email text;
+
 create unique index if not exists students_email_ci_unique
   on public.students (lower(email))
   where email is not null;
