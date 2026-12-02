@@ -1,6 +1,6 @@
 # Nexo Escolar
 
-Protótipo do Nexo Escolar, um portal de gestão educacional feito com HTML, CSS e JavaScript. A interface funciona no navegador, sem etapa de compilação ou instalação de dependências.
+Protótipo do Nexo Escolar, um portal de gestão educacional feito com React e Vite.
 
 ## Funcionalidades
 
@@ -19,9 +19,18 @@ Protótipo do Nexo Escolar, um portal de gestão educacional feito com HTML, CSS
    ```
 
 2. Abra a pasta do projeto.
-3. Abra `index.html` no navegador. Também é possível executar o projeto com uma extensão de servidor local, como Live Server no VS Code.
+3. Instale as dependências e execute a aplicação React:
 
-Não é necessário instalar pacotes ou compilar o projeto.
+   ```bash
+   npm.cmd install
+   npm.cmd run dev
+   ```
+
+Para gerar os arquivos de produção:
+
+```bash
+npm.cmd run build
+```
 
 ## Contas de demonstração
 
